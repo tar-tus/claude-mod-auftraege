@@ -1,0 +1,6 @@
+{
+  "name": "auftraege",
+  "version": "0.4.4",
+  "description": "Auftrags-Uebersicht: alle Sitzungen mit Fortschritt und offenen Fragen in einem Fenster",
+  "types": "./types/index.d.ts"
+}

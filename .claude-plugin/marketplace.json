@@ -1,0 +1,7 @@
+{
+  "name": "tar-tus-mods",
+  "owner": { "name": "tar-tus" },
+  "plugins": [
+    { "name": "auftraege", "source": "./auftraege", "description": "Auftrags-Uebersicht: alle Sitzungen mit Fortschritt und offenen Fragen in einem Fenster" }
+  ]
+}
